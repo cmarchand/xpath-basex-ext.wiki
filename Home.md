@@ -25,3 +25,8 @@ declare namespace tmx = "top:marchand:xml:extfunctions" ;
 
 tmx:basex-query(query as xs:string, server as xs:string, port as xs:string, user as xs:string, password as xs:string) as item()*
 ```
+
+To declare this extension function in Saxon :
+```
+configuration.registerExtensionFunction(new fr.efl.saxon.basex.BaseXQuery());
+```
