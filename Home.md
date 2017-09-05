@@ -30,3 +30,5 @@ To declare this extension function in Saxon :
 ```
 configuration.registerExtensionFunction(new fr.efl.saxon.basex.BaseXQuery());
 ```
+
+If you search for a Marklogic XPath extension, have a look at [Axel Court](https://github.com/AxelCourt) great project : [saxon-marklogic-ext](https://github.com/AxelCourt/saxon-marklogic-ext)
